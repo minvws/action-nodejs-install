@@ -1,0 +1,54 @@
+publiccodeYmlVersion: "0.8"
+name: Node.js Install GitHub Action
+url: https://github.com/minvws/action-nodejs-install
+softwareType: addon
+developmentStatus: stable
+
+platforms:
+  - linux
+
+categories:
+  - it-development
+
+organisation:
+  uri: https://github.com/minvws
+  name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+description:
+  en:
+    localisedName: Node.js Install GitHub Action
+    shortDescription: >-
+      GitHub Action that sets up Node.js and installs the npm dependencies of
+      a JavaScript project.
+    longDescription: |
+      Node.js Install is a reusable GitHub Action for installing the
+      dependencies of a JavaScript project that uses Node.js. It sets up the
+      requested Node.js version with npm caching, can authenticate against a
+      package registry with a read-only token, optionally audits the
+      dependencies with npm audit at a configurable level, and installs the
+      dependencies with npm ci without running install scripts.
+    documentation: https://github.com/minvws/action-nodejs-install#readme
+    features:
+      - Sets up Node.js from a version or a version file
+      - Caches npm dependencies
+      - Optional registry authentication with a read-only token
+      - Optional npm audit with configurable audit level
+      - Installs dependencies with npm ci without install scripts
+
+legal:
+  license: EUPL-1.2
+  mainCopyrightOwner: Ministerie van Volksgezondheid, Welzijn en Sport
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
+
+dependsOn:
+  proprietary:
+    - name: GitHub Actions
